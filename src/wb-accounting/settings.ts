@@ -10,4 +10,3 @@ export const settings = {
   apiToken: "b008f86bebb2737f6a6f0fb23c6f5da2",
   clientSecret: "y7zKUVQDT7S8sTQCBNR3YbDgbleph1QHt61QTC4X",
 }
-export const LEGACY_SERVICE_TOKEN = "tok_ATWS8PHp9NHfYjFM5DI4pZj59fhZ5R1Py4oJe2Jb"
