@@ -1,0 +1,5 @@
+{
+  "spec": [
+    "wb-legacy/**/*.test.cjs"
+  ]
+}
